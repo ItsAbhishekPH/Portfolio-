@@ -1,0 +1,427 @@
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   GLOBAL
+========================= */
+body {
+    background-color: #0b0b0b;
+    color: #f5f5f5;
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1100px;
+}
+
+body {
+    padding-top: 72px;
+}
+
+#home {
+    padding-top: 32px; /* small breathing space */
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero h1 {
+    font-size: 3.4rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.hero h1 span {
+    color: #3b82f6;
+}
+
+.hero h4 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #cbd5f5;
+    margin-top: 10px;
+}
+
+.hero p {
+    font-size: 1.05rem;
+    color: #e5e7eb;
+    max-width: 520px;
+    margin-top: 16px;
+}
+
+/* BUTTON */
+.btn-custom {
+    background-color: #3b82f6;
+    color: #ffffff;
+    font-weight: 500;
+    padding: 10px 26px;
+    border-radius: 999px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-custom:hover {
+    background-color: #2563eb;
+}
+
+/* PROFILE IMAGE */
+.profile-img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-top: 32px;
+}
+
+/* =========================
+   SECTIONS (REDUCED GAP)
+========================= */
+section {
+    padding: 32px 0;
+}
+
+.section-title {
+    margin-bottom: 12px;
+    font-size: 1.7rem;
+    color: #ffffff;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.custom-navbar {
+    background-color: rgba(11, 11, 11, 0.9);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid #1f2933;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #ffffff;
+}
+
+.navbar-brand span {
+    color: #3b82f6;
+}
+
+.navbar-nav .nav-link {
+    color: #e5e7eb;
+    margin-left: 18px;
+    font-size: 0.9rem;
+    transition: color 0.25s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #3b82f6;
+}
+
+/* Offset for fixed navbar */
+#home {
+    padding-top: 100px;
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+.skill-card {
+    background-color: #111111;
+    border: 1px solid #1f2933;
+    border-radius: 14px;
+    padding: 22px;
+    height: 100%;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: #3b82f6;
+}
+
+.skill-card h5 {
+    margin-top: 14px;
+    margin-bottom: 8px;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.skill-card p {
+    color: #d1d5db;
+    font-size: 0.95rem;
+}
+
+.skill-icon {
+    font-size: 1.7rem;
+    color: #3b82f6;
+}
+
+/* =========================
+   PROJECTS GRID (NO SCROLL)
+========================= */
+.projects-scroll {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* PROJECT CARD */
+.project-card {
+    background-color: #111111;
+    border: 1px solid #1f2933;
+    border-radius: 16px;
+    padding: 26px;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    border-color: #3b82f6;
+}
+
+/* PROJECT HEADER */
+.project-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+}
+
+.project-card h4 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.project-date {
+    font-size: 0.8rem;
+    color: #9ca3af;
+    white-space: nowrap;
+}
+
+/* PROJECT CONTENT */
+.project-tech {
+    margin-top: 6px;
+    font-size: 0.85rem;
+    color: #93c5fd;
+}
+
+.project-desc {
+    margin-top: 12px;
+    color: #e5e7eb;
+}
+
+.project-points {
+    margin-top: 14px;
+    padding-left: 16px;
+}
+
+.project-points li {
+    margin-bottom: 5px;
+    color: #d1d5db;
+}
+
+/* PROJECT LINKS */
+.project-links {
+    margin-top: 18px;
+}
+
+/* GITHUB BUTTON */
+.github-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 16px;
+    font-size: 0.85rem;
+    border-radius: 999px;
+    background-color: transparent;
+    border: 1px solid #3b82f6;
+    color: #3b82f6;
+    text-decoration: none;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.github-btn:hover {
+    background-color: #3b82f6;
+    color: #ffffff;
+}
+
+/* =========================
+   EXPERIENCE
+========================= */
+.experience-card {
+    background-color: #111111;
+    border: 1px solid #1f2933;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    transition: border-color 0.25s ease;
+}
+
+.experience-card:hover {
+    border-color: #3b82f6;
+}
+
+.experience-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+}
+
+.experience-card h4 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.experience-date {
+    font-size: 0.8rem;
+    color: #9ca3af;
+}
+
+.experience-org {
+    margin-top: 4px;
+    font-size: 0.9rem;
+    color: #93c5fd;
+}
+
+.experience-points {
+    margin-top: 12px;
+    padding-left: 16px;
+}
+
+.experience-points li {
+    margin-bottom: 5px;
+    color: #d1d5db;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 992px) {
+    .projects-scroll {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .projects-scroll {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .profile-img {
+        width: 220px;
+        height: 220px;
+    }
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-list {
+    max-width: 520px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.contact-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 16px;
+    background-color: #111111;
+    border: 1px solid #1f2933;
+    border-radius: 12px;
+    color: #e5e7eb;
+}
+
+.contact-row i {
+    font-size: 1.1rem;
+    color: #02f31a;
+}
+
+.contact-row span {
+    flex: 1;
+    font-size: 0.95rem;
+}
+
+/* Copy button */
+.contact-row button {
+    background: transparent;
+    border: none;
+    color: #9ca3af;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: color 0.2s ease;
+}
+
+.contact-row button:hover {
+    color: #3b82f6;
+}
+
+/* Links */
+.contact-row.link {
+    text-decoration: none;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.contact-row.link:hover {
+    border-color: #3b82f6;
+    transform: translateX(4px);
+}
+/* =========================
+   COPY TOOLTIP
+========================= */
+
+.copy-btn {
+    position: relative;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: #9ca3af;
+    font-size: 1rem;
+}
+
+.copy-btn:hover {
+    color: #3b82f6;
+}
+
+/* Tooltip */
+.copy-tooltip {
+    position: absolute;
+    bottom: 120%;
+    right: 0;
+    background-color: #3b82f6;
+    color: #ffffff;
+    font-size: 0.7rem;
+    padding: 4px 8px;
+    border-radius: 6px;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(4px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+/* Show tooltip */
+.copy-btn.show .copy-tooltip {
+    opacity: 1;
+    transform: translateY(0);
+}
